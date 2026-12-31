@@ -1,4 +1,4 @@
-![Final Hours Banner](https://raw.githubusercontent.com/Chromiell/final-hours/refs/heads/main/banner.png)
+![Final Hours Banner](https://raw.githubusercontent.com/Chromiell/final-hours/refs/heads/main/preview.jpg)
 
 # 🌑 Final Hours
 

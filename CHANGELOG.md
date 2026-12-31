@@ -5,6 +5,14 @@ All notable changes to the "final-hours" extension will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.0.7]
+
+- Replaced the banner image with a new preview image
+
+## [v1.0.6]
+
+- Updated editor line number color to make it lighter
+
 ## [v1.0.5]
 
 - Adjusted the statusBar background color
